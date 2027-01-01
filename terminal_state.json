@@ -1,0 +1,14 @@
+{
+  "runs": 1,
+  "last_user": "mxcro-exe",
+  "last_cmd": "whoami",
+  "last_time": "2027-01-01 14:15 UTC",
+  "output_lines": [
+    "mxcro (mxcro-exe) — Security, Post-Quantum Crypto & Local-First AI Builder",
+    "stack  : Python · Dart/Flutter · Win32 C++ · Kotlin · PowerShell WPF · Next.js",
+    "motto  : zero cloud lock-in, zero bloat, ship real systems."
+  ],
+  "history": [
+    "whoami -> @mxcro-exe"
+  ]
+}
