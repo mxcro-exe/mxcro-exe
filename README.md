@@ -5,11 +5,11 @@
 </picture>
 
 <p align="center">
-  <a href="https://portfolio-smoky-phi-31.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/n%E1%B4%80%E1%B4%A0%E1%B4%87%E1%B4%87%C9%B4-r-83275b330">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:naveencys@gmail.com">naveencys@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://t.me/mxcro_tel">Telegram</a> &nbsp;·&nbsp;
-  <a href="https://discord.com/users/1544752428271013888">Discord</a>
+  <a href="https://portfolio-smoky-phi-31.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-globe-dark.svg" /><img src="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-globe-light.svg" width="14" height="14" alt="" /></picture>&nbsp;Portfolio</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/naveen-r-83275b330"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-linkedin-dark.svg" /><img src="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-linkedin-light.svg" width="14" height="14" alt="" /></picture>&nbsp;LinkedIn</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:naveencys@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-mail-dark.svg" /><img src="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-mail-light.svg" width="14" height="14" alt="" /></picture>&nbsp;naveencys@gmail.com</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://t.me/mxcro_tel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-telegram-dark.svg" /><img src="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-telegram-light.svg" width="14" height="14" alt="" /></picture>&nbsp;Telegram</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://discord.com/users/1544752428271013888"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-discord-dark.svg" /><img src="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/icon-discord-light.svg" width="14" height="14" alt="" /></picture>&nbsp;Discord</a>
 </p>
 
 ### Selected Work
