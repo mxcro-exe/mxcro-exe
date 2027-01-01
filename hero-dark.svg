@@ -45,8 +45,8 @@
         <!-- Crisp M geometric monogram -->
         <path d="M-24,18 L-24,-18 L0,6 L24,-18 L24,18" fill="none" stroke="#F1F5F9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
-      <text x="190" y="198" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="28" font-weight="900" letter-spacing="5" fill="#F1F5F9">MXCRO</text>
-      <text x="190" y="220" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="#0A84FF">SYSTEMS · PQC · LOCAL AI</text>
+      <text x="190" y="198" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22.5" font-weight="900" letter-spacing="2.2" fill="#F1F5F9">NAVEEN X MXCRO</text>
+      <text x="190" y="220" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#0A84FF">SALEM, TN · SYSTEMS · PQC · AI</text>
     </g>
 
     <!-- Right Neofetch Telemetry Panel -->
@@ -56,10 +56,10 @@
       <text x="96" y="14" font-size="14" font-weight="800" fill="#10B981">github.com</text>
       <line x1="0" y1="26" x2="650" y2="26" stroke="#1E293B" stroke-width="1"/>
 
-      <text x="0" y="50" font-size="12" fill="#94A3B8">ROLE     :</text><text x="96" y="50" font-size="12" font-weight="700" fill="#F1F5F9">Security, Post-Quantum Crypto &amp; Local-First AI Engineer</text>
+      <text x="0" y="50" font-size="12" fill="#94A3B8">ROLE     :</text><text x="96" y="50" font-size="12" font-weight="700" fill="#F1F5F9">Naveen R · B.E. Cybersecurity (CGPA 7.83) · PQC &amp; Local AI</text>
       <text x="0" y="72" font-size="12" fill="#94A3B8">FOCUS    :</text><text x="96" y="72" font-size="12" fill="#F1F5F9">ML-KEM-1024 · WFP/eBPF WAF · Ollama + ADB · Flutter C++</text>
-      <text x="0" y="94" font-size="12" fill="#94A3B8">LOCALE   :</text><text x="96" y="94" font-size="12" fill="#F1F5F9">Bilingual Systems (English + Tamil) · Zero-Cloud Default</text>
-      <text x="0" y="116" font-size="12" fill="#94A3B8">UPTIME   :</text><text x="96" y="116" font-size="12" font-weight="700" fill="#10B981">241 days active</text><text x="234" y="116" font-size="11.5" fill="#475569">| updated 2027-01-01 14:09 UTC</text>
+      <text x="0" y="94" font-size="12" fill="#94A3B8">TRACK    :</text><text x="96" y="94" font-size="12" fill="#F1F5F9">2 Internships · 9 Certs · HACKNEXT'25 · Expo Runner-Up</text>
+      <text x="0" y="116" font-size="12" fill="#94A3B8">UPTIME   :</text><text x="96" y="116" font-size="12" font-weight="700" fill="#10B981">241 days active</text><text x="234" y="116" font-size="11.5" fill="#475569">| updated 2027-01-01 14:24 UTC</text>
 
       <!-- Live Stat Tiles -->
       <g transform="translate(0,132)">

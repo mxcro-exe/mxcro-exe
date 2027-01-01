@@ -2,11 +2,12 @@
   "runs": 1,
   "last_user": "mxcro-exe",
   "last_cmd": "whoami",
-  "last_time": "2027-01-01 14:15 UTC",
+  "last_time": "2027-01-01 14:25 UTC",
   "output_lines": [
-    "mxcro (mxcro-exe) — Security, Post-Quantum Crypto & Local-First AI Builder",
-    "stack  : Python · Dart/Flutter · Win32 C++ · Kotlin · PowerShell WPF · Next.js",
-    "motto  : zero cloud lock-in, zero bloat, ship real systems."
+    "NAVEEN X MXCRO (mxcro-exe) — B.E. Cybersecurity · Salem, TN",
+    "focus : ML-KEM-1024 · Kernel WAF (WFP/eBPF) · Offline AI · Flutter C++",
+    "creds : 2 Internships · 9 Verified Certs · Project Expo Runner-Up",
+    "web   : portfolio-smoky-phi-31.vercel.app  |  Open for Roles"
   ],
   "history": [
     "whoami -> @mxcro-exe"

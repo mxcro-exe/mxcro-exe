@@ -12,8 +12,8 @@
   <text x="210" y="76" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">whoami</text>
   <rect x="216" y="84" width="10" height="3" fill="#10B981"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
   <line x1="34" y1="98" x2="1126" y2="98" stroke="#1E293B" stroke-dasharray="4 4"/>
-  <text x="34" y="126" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#F1F5F9">mxcro (mxcro-exe) — Security, Post-Quantum Crypto &amp; Local-First AI Builder</text><text x="34" y="148" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#F1F5F9">stack  : Python · Dart/Flutter · Win32 C++ · Kotlin · PowerShell WPF · Next.js</text><text x="34" y="170" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#F1F5F9">motto  : zero cloud lock-in, zero bloat, ship real systems.</text>
+  <text x="34" y="126" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#F1F5F9">NAVEEN X MXCRO (mxcro-exe) — B.E. Cybersecurity · Salem, TN</text><text x="34" y="148" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#F1F5F9">focus : ML-KEM-1024 · Kernel WAF (WFP/eBPF) · Offline AI · Flutter C++</text><text x="34" y="170" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#F1F5F9">creds : 2 Internships · 9 Verified Certs · Project Expo Runner-Up</text><text x="34" y="192" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#F1F5F9">web   : portfolio-smoky-phi-31.vercel.app  |  Open for Roles</text>
   <line x1="34" y1="234" x2="1126" y2="234" stroke="#1E293B"/>
   <text x="34" y="256" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#475569">RECENT: whoami -&gt; @mxcro-exe</text>
-  <text x="1126" y="256" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#94A3B8">2027-01-01 14:15 UTC</text>
+  <text x="1126" y="256" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#94A3B8">2027-01-01 14:25 UTC</text>
 </svg>
