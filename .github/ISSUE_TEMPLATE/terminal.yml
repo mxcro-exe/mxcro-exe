@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Submit this issue as-is to execute the command in the title on **`mxcro-exe`'s live profile terminal**!
-        Allowed commands: `whoami`, `projects`, `stack`, `pqc`, `waf`, `jarvis`, `desk`, `ping`.
+        Allowed commands: `whoami`, `projects`, `stack`, `pqc`, `waf`, `jarvis`, `desk`, `creds`, `contact`, `ping`.
         The workflow replies with the output, updates the SVG live, and closes this issue automatically.
   - type: input
     id: note

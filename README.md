@@ -7,7 +7,19 @@
 <br/>
 
 <p align="center">
-  <b>I build post-quantum security systems, autonomous AI firewalls, and local-first Windows/Android software — zero cloud lock-in, zero bloat.</b>
+  <b>Naveen R (<code>NAVEEN X MXCRO</code>)</b> — B.E. Cybersecurity scholar building post-quantum crypto, autonomous AI firewalls, and local-first Windows/Android software. Zero cloud lock-in, zero bloat.
+</p>
+
+<p align="center">
+  <a href="https://portfolio-smoky-phi-31.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/n%E1%B4%80%E1%B4%A0%E1%B4%87%E1%B4%87%C9%B4-r-83275b330">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:naveencys@gmail.com">naveencys@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://t.me/mxcro_tel">Telegram</a> &nbsp;·&nbsp;
+  <a href="https://discord.com/users/1544752428271013888">Discord</a>
+</p>
+
+<p align="center">
+  <sub>📍 Salem, Tamil Nadu, India &nbsp;·&nbsp; EN / தமிழ் &nbsp;·&nbsp; Open to Cybersecurity Internships &amp; Full-Time Roles</sub>
 </p>
 
 <p align="center">
@@ -16,7 +28,7 @@
   <a href="#commit-ohlc-momentum">OHLC Momentum</a> &nbsp;·&nbsp;
   <a href="#interactive-node-terminal">Interactive Terminal</a> &nbsp;·&nbsp;
   <a href="#live-ship-log">Ship Log</a> &nbsp;·&nbsp;
-  <a href="#engineering-axioms">Axioms</a>
+  <a href="#credentials--experience">Credentials</a>
 </p>
 
 ---
@@ -86,6 +98,8 @@ Click any command below to execute it remotely via **GitHub Issues + GitHub Acti
   <a href="https://github.com/mxcro-exe/mxcro-exe/issues/new?template=terminal.yml&title=term%3Awaf"><code>$ waf</code></a> &nbsp;·&nbsp;
   <a href="https://github.com/mxcro-exe/mxcro-exe/issues/new?template=terminal.yml&title=term%3Ajarvis"><code>$ jarvis</code></a> &nbsp;·&nbsp;
   <a href="https://github.com/mxcro-exe/mxcro-exe/issues/new?template=terminal.yml&title=term%3Adesk"><code>$ desk</code></a> &nbsp;·&nbsp;
+  <a href="https://github.com/mxcro-exe/mxcro-exe/issues/new?template=terminal.yml&title=term%3Acreds"><code>$ creds</code></a> &nbsp;·&nbsp;
+  <a href="https://github.com/mxcro-exe/mxcro-exe/issues/new?template=terminal.yml&title=term%3Acontact"><code>$ contact</code></a> &nbsp;·&nbsp;
   <a href="https://github.com/mxcro-exe/mxcro-exe/issues/new?template=terminal.yml&title=term%3Aping"><code>$ ping</code></a>
 </p>
 
@@ -98,6 +112,18 @@ Click any command below to execute it remotely via **GitHub Issues + GitHub Acti
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/activity-light.svg" />
   <img alt="MXCRO Live Ship Log" src="https://raw.githubusercontent.com/mxcro-exe/mxcro-exe/output/activity-dark.svg" width="100%" />
 </picture>
+
+---
+
+### Credentials &amp; Experience
+
+| Track | Organization | Details |
+| :--- | :--- | :--- |
+| **Education** | Paavai Engineering College (`2023–2027`) | **B.E. Cybersecurity** · Namakkal, TN · **CGPA `7.83`** |
+| **Internship** | Eduphoenix Solutions Pvt. Ltd. (`Jan–Feb 2026`) | Cybersecurity Intern — threat modeling, Kali Linux recon &amp; exploit labs |
+| **Internship** | NUX Software Solutions (`2025–2026`) | Linux &amp; Cybersecurity Training — Coimbatore · Cert `NSS 09/RLSA/2061` |
+| **Recognition** | Paavai Eng. College &amp; SNS College of Tech | **Project Expo Runner-Up (2nd Place)** · **HACKNEXT'25** 30-Hr National Hackathon |
+| **Certifications** | **9 Verified Credentials** | 7 GUVI/HCL (Python, DB, ML, Scikit-Learn, AI, Chatbot) + Eduphoenix + NUX |
 
 ---
 

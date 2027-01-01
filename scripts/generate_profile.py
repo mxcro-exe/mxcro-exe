@@ -130,9 +130,10 @@ def load_terminal_state():
         "last_cmd": "whoami",
         "last_time": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "output_lines": [
-            "mxcro (mxcro-exe) — Systems, PQC & Local-First AI Builder",
+            "NAVEEN X MXCRO (mxcro-exe) — B.E. Cybersecurity · Salem, TN",
             "focus : ML-KEM-1024 · Kernel WAF (WFP/eBPF) · Offline AI · Flutter C++",
-            "status: building zero-bloat tools in English + Tamil",
+            "creds : 2 Internships · 9 Verified Certs · Project Expo Runner-Up",
+            "web   : portfolio-smoky-phi-31.vercel.app  |  Open for Roles",
         ],
         "history": [
             "whoami  -> @mxcro-exe",
@@ -305,8 +306,8 @@ def render_hero(m, mode):
         <!-- Crisp M geometric monogram -->
         <path d="M-24,18 L-24,-18 L0,6 L24,-18 L24,18" fill="none" stroke="{t['text']}" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
-      <text x="190" y="198" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="28" font-weight="900" letter-spacing="5" fill="{t['text']}">MXCRO</text>
-      <text x="190" y="220" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="{t['accent']}">SYSTEMS · PQC · LOCAL AI</text>
+      <text x="190" y="198" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22.5" font-weight="900" letter-spacing="2.2" fill="{t['text']}">NAVEEN X MXCRO</text>
+      <text x="190" y="220" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="{t['accent']}">SALEM, TN · SYSTEMS · PQC · AI</text>
     </g>
 
     <!-- Right Neofetch Telemetry Panel -->
@@ -316,9 +317,9 @@ def render_hero(m, mode):
       <text x="96" y="14" font-size="14" font-weight="800" fill="{t['accent2']}">github.com</text>
       <line x1="0" y1="26" x2="650" y2="26" stroke="{t['border']}" stroke-width="1"/>
 
-      <text x="0" y="50" font-size="12" fill="{t['muted']}">ROLE     :</text><text x="96" y="50" font-size="12" font-weight="700" fill="{t['text']}">Security, Post-Quantum Crypto &amp; Local-First AI Engineer</text>
+      <text x="0" y="50" font-size="12" fill="{t['muted']}">ROLE     :</text><text x="96" y="50" font-size="12" font-weight="700" fill="{t['text']}">Naveen R · B.E. Cybersecurity (CGPA 7.83) · PQC &amp; Local AI</text>
       <text x="0" y="72" font-size="12" fill="{t['muted']}">FOCUS    :</text><text x="96" y="72" font-size="12" fill="{t['text']}">ML-KEM-1024 · WFP/eBPF WAF · Ollama + ADB · Flutter C++</text>
-      <text x="0" y="94" font-size="12" fill="{t['muted']}">LOCALE   :</text><text x="96" y="94" font-size="12" fill="{t['text']}">Bilingual Systems (English + Tamil) · Zero-Cloud Default</text>
+      <text x="0" y="94" font-size="12" fill="{t['muted']}">TRACK    :</text><text x="96" y="94" font-size="12" fill="{t['text']}">2 Internships · 9 Certs · HACKNEXT'25 · Expo Runner-Up</text>
       <text x="0" y="116" font-size="12" fill="{t['muted']}">UPTIME   :</text><text x="96" y="116" font-size="12" font-weight="700" fill="{t['accent2']}">{m['days_alive']} days active</text><text x="234" y="116" font-size="11.5" fill="{t['dim']}">| updated {esc(m['updated'])}</text>
 
       <!-- Live Stat Tiles -->
@@ -476,7 +477,7 @@ def render_footer(mode):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 54" width="1160" height="54" role="img" aria-label="MXCRO Footer">
   <rect x="2" y="2" width="1156" height="50" rx="12" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1"/>
   <circle cx="32" cy="27" r="4" fill="{t['accent2']}"><animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/></circle>
-  <text x="580" y="31" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="{t['muted']}">MXCRO-EXE  ·  SYSTEMS  ·  POST-QUANTUM CRYPTO  ·  LOCAL-FIRST AI</text>
+  <text x="580" y="31" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="{t['muted']}">NAVEEN X MXCRO  ·  SYSTEMS  ·  POST-QUANTUM CRYPTO  ·  LOCAL-FIRST AI</text>
   <text x="1128" y="31" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="{t['dim']}">© 2026–2027 mxcro</text>
 </svg>'''
 

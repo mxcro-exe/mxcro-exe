@@ -16,9 +16,22 @@ REPLY_PATH = os.environ.get("REPLY_PATH", "reply.md")
 
 COMMANDS = {
     "whoami": [
-        "mxcro (mxcro-exe) — Security, Post-Quantum Crypto & Local-First AI Builder",
+        "NAVEEN X MXCRO (mxcro-exe) — B.E. Cybersecurity · Salem, TN",
         "stack  : Python · Dart/Flutter · Win32 C++ · Kotlin · PowerShell WPF · Next.js",
-        "motto  : zero cloud lock-in, zero bloat, ship real systems.",
+        "creds  : Paavai Eng. College (7.83 CGPA) · 2 Internships · 9 Verified Certs",
+        "status : Open to Cybersecurity Internships & Full-Time Roles",
+    ],
+    "creds": [
+        "EDU    : B.E. Cybersecurity · Paavai Eng. College (2023-2027) · CGPA 7.83",
+        "EXP 01 : Cybersecurity Intern — Eduphoenix Solutions (Jan-Feb 2026)",
+        "EXP 02 : Linux & Security Intern — NUX Software Solutions (NSS 09/RLSA/2061)",
+        "AWARDS : Project Expo Runner-Up · HACKNEXT'25 30-Hr National Hackathon · 9 Certs",
+    ],
+    "contact": [
+        "WEB      : https://portfolio-smoky-phi-31.vercel.app/",
+        "EMAIL    : naveencys@gmail.com",
+        "DISCORD  : mxcro__   |   TELEGRAM: @mxcro_tel",
+        "GITHUB   : https://github.com/mxcro-exe",
     ],
     "projects": [
         "01. QUANT PQC      -> ML-KEM-1024 + ML-DSA-87 + SLH-DSA (73 pytest pass)",
