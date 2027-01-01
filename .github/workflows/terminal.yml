@@ -1,0 +1,57 @@
+name: Interactive Terminal Command
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  run-command:
+    if: startsWith(github.event.issue.title, 'term:')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          path: main_src
+
+      - name: Checkout output branch
+        uses: actions/checkout@v4
+        with:
+          ref: output
+          path: out_branch
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Execute whitelisted terminal command
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          TERMINAL_STATE_PATH: out_branch/terminal_state.json
+          OUT_DIR: out_branch
+          REPLY_PATH: reply.md
+        run: |
+          python main_src/scripts/handle_terminal.py
+
+      - name: Commit updated terminal SVG to output branch
+        run: |
+          cd out_branch
+          git config user.name "mxcro-terminal[bot]"
+          git config user.email "281830050+mxcro-exe@users.noreply.github.com"
+          git add terminal-dark.svg terminal-light.svg terminal_state.json
+          git commit -m "chore: terminal run by @${{ github.event.issue.user.login }}" || echo "No change"
+          git push origin output
+
+      - name: Reply & close trigger issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUM" -R "${{ github.repository }}" --body-file reply.md
+          gh issue close "$ISSUE_NUM" -R "${{ github.repository }}" --reason completed

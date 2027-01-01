@@ -1,0 +1,18 @@
+name: Run Terminal Command
+description: Execute a whitelisted command on the live mxcro-exe profile terminal
+title: "term:whoami"
+labels: ["terminal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit this issue as-is to execute the command in the title on **`mxcro-exe`'s live profile terminal**!
+        Allowed commands: `whoami`, `projects`, `stack`, `pqc`, `waf`, `jarvis`, `desk`, `ping`.
+        The workflow replies with the output, updates the SVG live, and closes this issue automatically.
+  - type: input
+    id: note
+    attributes:
+      label: Optional note
+      placeholder: "Say hello (optional — only the whitelisted title command executes)"
+    validations:
+      required: false

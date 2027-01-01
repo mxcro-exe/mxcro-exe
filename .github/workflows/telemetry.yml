@@ -1,0 +1,67 @@
+name: Update Live Profile SVGs
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_profile.py"
+      - ".github/workflows/telemetry.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          path: main_src
+
+      - name: Checkout output branch (if exists)
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: output
+          path: out_branch
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Preserve live terminal state & generate SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PROFILE_OWNER: mxcro-exe
+          OUT_DIR: out_branch
+          TERMINAL_STATE_PATH: out_branch/terminal_state.json
+        run: |
+          mkdir -p out_branch
+          if [ ! -f out_branch/terminal_state.json ]; then
+            cp main_src/data/terminal_state.json out_branch/terminal_state.json
+          fi
+          python main_src/scripts/generate_profile.py
+
+      - name: Publish SVGs to orphan output branch
+        run: |
+          cd out_branch
+          if [ ! -d .git ]; then
+            git init -b output
+          fi
+          git config user.name "mxcro-telemetry[bot]"
+          git config user.email "281830050+mxcro-exe@users.noreply.github.com"
+          git add *.svg terminal_state.json
+          if git diff --cached --quiet; then
+            echo "No visual changes."
+            exit 0
+          fi
+          git commit -m "chore: refresh live telemetry SVGs"
+          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" 2>/dev/null || \
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push origin output --force
