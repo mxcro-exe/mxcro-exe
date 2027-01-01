@@ -1,91 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 356" width="1160" height="356" role="img" aria-label="MXCRO Kernel Telemetry HUD">
-  <defs>
-    <pattern id="g_light" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0 L0 0 0 28" fill="none" stroke="#E8ECEF" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="rim_light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0969DA"/>
-      <stop offset="50%" stop-color="#1A7F37"/>
-      <stop offset="100%" stop-color="#0969DA"/>
-    </linearGradient>
-    <clipPath id="hc_light"><rect x="2" y="2" width="1156" height="352" rx="18"/></clipPath>
-    <clipPath id="bc_light"><rect x="466" y="266" width="650" height="12" rx="6"/></clipPath>
-  </defs>
-  <g clip-path="url(#hc_light)">
-    <rect x="2" y="2" width="1156" height="352" fill="#F6F8FA"/>
-    <rect x="2" y="2" width="1156" height="352" fill="url(#g_light)"/>
-    <!-- Subtle vertical scan beam -->
-    <rect x="2" y="2" width="3" height="352" fill="#1A7F37" opacity="0.08">
-      <animate attributeName="x" values="2;1156;2" dur="11s" repeatCount="indefinite"/>
-    </rect>
-    <!-- Top Window Chrome -->
-    <rect x="2" y="2" width="1156" height="38" fill="#F0F3F6"/>
-    <line x1="2" y1="40" x2="1158" y2="40" stroke="#D0D7DE" stroke-width="1"/>
-    <circle cx="28" cy="21" r="5" fill="#FF5F56"/>
-    <circle cx="46" cy="21" r="5" fill="#FFBD2E"/>
-    <circle cx="64" cy="21" r="5" fill="#27C93F"/>
-    <text x="90" y="25" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="600" fill="#57606A">mxcro@kernel-node01 — telemetry.py --live</text>
-    <circle cx="1018" cy="21" r="4" fill="#1A7F37">
-      <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <text x="1030" y="25" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#57606A">LIVE SYNC · 12H</text>
-
-    <!-- Left Architectural Geometric MXCRO Crest -->
-    <g transform="translate(46,72)">
-      <rect width="380" height="248" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
-      <!-- Rotating precision reticle -->
-      <g transform="translate(190,104)">
-        <circle r="70" fill="none" stroke="#D0D7DE" stroke-width="1"/>
-        <circle r="58" fill="none" stroke="#0969DA" stroke-width="1.6" stroke-dasharray="18 10" opacity="0.85">
-          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
-        </circle>
-        <circle r="44" fill="none" stroke="#1A7F37" stroke-width="1.4" stroke-dasharray="8 6" opacity="0.85">
-          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="16s" repeatCount="indefinite"/>
-        </circle>
-        <!-- Crisp M geometric monogram -->
-        <path d="M-24,18 L-24,-18 L0,6 L24,-18 L24,18" fill="none" stroke="#1F2328" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </g>
-      <text x="190" y="198" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22.5" font-weight="900" letter-spacing="2.2" fill="#1F2328">NAVEEN X MXCRO</text>
-      <text x="190" y="220" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#0969DA">SALEM, TN · SYSTEMS · PQC · AI</text>
-    </g>
-
-    <!-- Right Neofetch Telemetry Panel -->
-    <g transform="translate(466,74)" font-family="JetBrains Mono, Consolas, monospace">
-      <text x="0" y="14" font-size="14" font-weight="800" fill="#0969DA">mxcro-exe</text>
-      <text x="82" y="14" font-size="14" fill="#8C959F">@</text>
-      <text x="96" y="14" font-size="14" font-weight="800" fill="#1A7F37">github.com</text>
-      <line x1="0" y1="26" x2="650" y2="26" stroke="#D0D7DE" stroke-width="1"/>
-
-      <text x="0" y="50" font-size="12" fill="#57606A">ROLE     :</text><text x="96" y="50" font-size="12" font-weight="700" fill="#1F2328">Naveen R · B.E. Cybersecurity (CGPA 7.83) · PQC &amp; Local AI</text>
-      <text x="0" y="72" font-size="12" fill="#57606A">FOCUS    :</text><text x="96" y="72" font-size="12" fill="#1F2328">ML-KEM-1024 · WFP/eBPF WAF · Ollama + ADB · Flutter C++</text>
-      <text x="0" y="94" font-size="12" fill="#57606A">TRACK    :</text><text x="96" y="94" font-size="12" fill="#1F2328">2 Internships · 9 Certs · HACKNEXT'25 · Expo Runner-Up</text>
-      <text x="0" y="116" font-size="12" fill="#57606A">UPTIME   :</text><text x="96" y="116" font-size="12" font-weight="700" fill="#1A7F37">241 days active</text><text x="234" y="116" font-size="11.5" fill="#8C959F">| updated 2027-01-01 14:24 UTC</text>
-
-      <!-- Live Stat Tiles -->
-      <g transform="translate(0,132)">
-        <rect x="0" y="0" width="152" height="46" rx="9" fill="#FFFFFF" stroke="#D0D7DE"/>
-        <text x="14" y="18" font-size="9.5" letter-spacing="1.2" fill="#57606A">CONTRIBUTIONS</text>
-        <text x="14" y="37" font-size="17" font-weight="800" fill="#1F2328">141</text>
-
-        <rect x="166" y="0" width="152" height="46" rx="9" fill="#FFFFFF" stroke="#D0D7DE"/>
-        <text x="180" y="18" font-size="9.5" letter-spacing="1.2" fill="#57606A">COMMITS (YR)</text>
-        <text x="180" y="37" font-size="17" font-weight="800" fill="#0969DA">125</text>
-
-        <rect x="332" y="0" width="152" height="46" rx="9" fill="#FFFFFF" stroke="#D0D7DE"/>
-        <text x="346" y="18" font-size="9.5" letter-spacing="1.2" fill="#57606A">PUBLIC REPOS</text>
-        <text x="346" y="37" font-size="17" font-weight="800" fill="#1F2328">15</text>
-
-        <rect x="498" y="0" width="152" height="46" rx="9" fill="#FFFFFF" stroke="#D0D7DE"/>
-        <text x="512" y="18" font-size="9.5" letter-spacing="1.2" fill="#57606A">RELEASES LIVE</text>
-        <text x="512" y="37" font-size="17" font-weight="800" fill="#9A6700">2</text>
-      </g>
-    </g>
-
-    <!-- Computed Language Bar -->
-    <rect x="466" y="266" width="650" height="12" rx="6" fill="#F0F3F6"/>
-    <g clip-path="url(#bc_light)"><rect x="466.0" y="266" width="355.5" height="12" fill="#3572A5"/><rect x="821.5" y="266" width="143.3" height="12" fill="#3178c6"/><rect x="964.8" y="266" width="68.8" height="12" fill="#f1e05a"/><rect x="1033.6" y="266" width="41.6" height="12" fill="#00B4AB"/><rect x="1075.2" y="266" width="40.8" height="12" fill="#663399"/></g>
-    <circle cx="471" cy="298" r="4" fill="#3572A5"/><text x="480" y="302" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#57606A">Python 49.6%</text><circle cx="601" cy="298" r="4" fill="#3178c6"/><text x="610" y="302" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#57606A">TypeScript 20.0%</text><circle cx="731" cy="298" r="4" fill="#f1e05a"/><text x="740" y="302" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#57606A">JavaScript 9.6%</text><circle cx="861" cy="298" r="4" fill="#00B4AB"/><text x="870" y="302" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#57606A">Dart 5.8%</text><circle cx="991" cy="298" r="4" fill="#663399"/><text x="1000" y="302" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#57606A">CSS 5.7%</text>
-    <text x="1116" y="330" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10" fill="#8C959F">custom python graphql svg engine · zero third-party stat apis</text>
-  </g>
-  <rect x="2" y="2" width="1156" height="352" rx="18" fill="none" stroke="url(#rim_light)" stroke-width="1.6" stroke-opacity="0.72"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 416" width="990" height="416" role="img" aria-label="NAVEEN X MXCRO — GitHub Profile">
+  <rect width="990" height="416" fill="#ffffff"/>
+  <!-- Crisp ASCII Portrait (zero box border, seamless canvas) -->
+  <text x="16" y="32.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">                    .:-=++**++=-:.                    </text><text x="16" y="45.8" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">               .:=+*#%@@@@@@@@@@%#*+=:.               </text><text x="16" y="59.6" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">            .-+#@@@@@@@@@@@@@@@@@@@@@@#+-.            </text><text x="16" y="73.4" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">          :=#%@@@@@@@@@@@@@@@@@@@@@@@@@@%#=:          </text><text x="16" y="87.2" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">        :+%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%+:         </text><text x="16" y="101.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">       =%@@@@@%#**++==+*%@@@@@@@@@@@@@@@@@@@%=        </text><text x="16" y="114.8" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">      +%@@@@%+:..      .:=#@@@@@@@@@@@@@@@@@@%+       </text><text x="16" y="128.6" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">     =%@@@%*:             :*%@@@%%@@@@@@@@@@@@%=      </text><text x="16" y="142.4" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">    =%@@@%+:              .+%#+=---=+#%@@@@@@@@%=     </text><text x="16" y="156.2" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">   .#@@@%+:.       ..      ..  ...   .=#@@@@@@@@#.    </text><text x="16" y="170.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">   =%@@%*:        .##:    .+*:  ..    :*%@@@@@@@%=    </text><text x="16" y="183.8" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">   #@@@#-.        :%@#.  .*@@+.       .:*@@@@@@@%#    </text><text x="16" y="197.6" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">  .%@@%+:         :*@@*..+@@@+.         :*%@@@@@@%.   </text><text x="16" y="211.4" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">  .%@@%+:         .-*#%**%@@*:.         .=#@@@@@@%.   </text><text x="16" y="225.2" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">  .%@@%*:       .:--===++*#+-.          .:*@@@@@@%.   </text><text x="16" y="239.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">   #@@@*:     .-+*####**+=-:.           .:*@@@@@@#    </text><text x="16" y="252.8" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">   =%@@%+.   :=#%@@@@%#*+=:.            .+%@@@@@%=    </text><text x="16" y="266.6" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">   .#@@@#-  :+%@@@@@@%#+-:.            .-#@@@@@@#.    </text><text x="16" y="280.4" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">    =%@@@*-:=#%@@@@@%#*+-.            .-*@@@@@@%=     </text><text x="16" y="294.2" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">     =%@@@#*#%@@@@@@%#*+=:.          :=#@@@@@@%=      </text><text x="16" y="308.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">      +%@@@@@%#%@@@@%%#*+=-:.      .-+#@@@@@@%+       </text><text x="16" y="321.8" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">       =%@@@@@@%%@@@@%%##*+=-::..:-+#%@@@@@@%=        </text><text x="16" y="335.6" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">        :+%@@@@@@@@@@@@%%###**++**#%%@@@@@%+:         </text><text x="16" y="349.4" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">          :=#%@@@@@@@@@@@@%%%%%%%@@@@@@%#=:           </text><text x="16" y="363.2" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">            .-+#@@@@@@@@@@@@@@@@@@@@#+-.              </text><text x="16" y="377.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">               .:=+*#%@@@@@@@@%#*+=:.                 </text><text x="16" y="390.8" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#24292f" opacity="0.92">                    .:-=++++=-:.                      </text>
+  <!-- Quiet hairline divider -->
+  <line x1="398" y1="22" x2="398" y2="396" stroke="#d8dee4" stroke-width="1"/>
+  <!-- Right Dotted-Leader Telemetry -->
+  <text x="420" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#0e1116">naveen@mxcro-exe</text><text x="552.8" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#d8dee4">──────────────────────────────────────</text><text x="420" y="54" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Identity</tspan><tspan fill="#d0d7de"> ........................... </tspan><tspan fill="#0e1116">Naveen R (NAVEEN X MXCRO)</tspan></text><text x="420" y="73.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Degree</tspan><tspan fill="#d0d7de"> .................... </tspan><tspan fill="#1f2328">B.E. Cybersecurity · Paavai (7.83)</tspan></text><text x="420" y="93.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Location</tspan><tspan fill="#d0d7de"> ............................ </tspan><tspan fill="#1f2328">Salem, Tamil Nadu, India</tspan></text><text x="420" y="112.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Focus</tspan><tspan fill="#d0d7de"> ................... </tspan><tspan fill="#1f2328">PQC · Kernel WAF · Local AI · Native</tspan></text><text x="420" y="132.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Languages</tspan><tspan fill="#d0d7de"> ................ </tspan><tspan fill="#1f2328">Python · Dart · TS · C++ · PS1 · TA</tspan></text><text x="420" y="151.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Track</tspan><tspan fill="#d0d7de"> .................. </tspan><tspan fill="#1f2328">Eduphoenix · NUX · 9 Certs · Expo 2nd</tspan></text><text x="420" y="181.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#9a6700">— Contact</text><line x1="498.0" y1="177.0" x2="964" y2="177.0" stroke="#d8dee4" stroke-width="1"/><text x="420" y="202.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Portfolio</tspan><tspan fill="#d0d7de"> .................. </tspan><tspan fill="#0969da">portfolio-smoky-phi-31.vercel.app</tspan></text><text x="420" y="221.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Email</tspan><tspan fill="#d0d7de"> .................................... </tspan><tspan fill="#1f2328">naveencys@gmail.com</tspan></text><text x="420" y="241.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Social</tspan><tspan fill="#d0d7de"> ................... </tspan><tspan fill="#1f2328">@mxcro_tel (TG) · mxcro__ (Discord)</tspan></text><text x="420" y="270.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#9a6700">— GitHub Telemetry</text><line x1="568.2" y1="266.5" x2="964" y2="266.5" stroke="#d8dee4" stroke-width="1"/><text x="420" y="291.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Repos</tspan><tspan fill="#d0d7de"> ................................. </tspan><tspan fill="#1f2328">15 Public (10 Private)</tspan></text><text x="420" y="311.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Activity</tspan><tspan fill="#d0d7de"> ...................... </tspan><tspan fill="#1f2328">141 contrib · 125 commits (yr)</tspan></text><text x="420" y="330.5" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Releases</tspan><tspan fill="#d0d7de"> ........................ </tspan><tspan fill="#1f2328">2 public (+2 private) · v1.0</tspan></text><text x="420" y="350.0" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6"><tspan fill="#9a6700" font-weight="600">Uptime</tspan><tspan fill="#d0d7de"> .......................... </tspan><tspan fill="#1a7f37">241 days · synced 2027-01-01</tspan></text>
+  <!-- Hairline Language Proportion Bar -->
+  <rect x="420.0" y="376" width="297.5" height="4" fill="#3572A5"/><rect x="717.5" y="376" width="120.0" height="4" fill="#3178c6"/><rect x="837.4" y="376" width="57.6" height="4" fill="#f1e05a"/><rect x="895.0" y="376" width="34.8" height="4" fill="#00B4AB"/><rect x="929.8" y="376" width="34.2" height="4" fill="#663399"/>
+  <text x="420" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#57606a">Python 49.6%  ·  TypeScript 20.0%  ·  JavaScript 9.6%  ·  Dart 5.8%  ·  CSS 5.7%</text>
 </svg>
